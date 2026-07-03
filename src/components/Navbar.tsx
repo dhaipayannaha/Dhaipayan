@@ -105,7 +105,7 @@ const Navbar = () => {
             {/* ── DESKTOP NAV ── */}
             <nav
                 aria-label="Main navigation"
-                className={`hidden md:flex items-center border rounded-full px-1.5 py-1 transition-all duration-300 ${navPillBg}`}
+                className={`hidden lg:flex items-center border rounded-full px-1.5 py-1 transition-all duration-300 ${navPillBg}`}
             >
                 {NAV_ITEMS.map(({ label, id }) => {
                     const isActive = activeId === id;
@@ -147,7 +147,7 @@ const Navbar = () => {
                 {/* Mobile hamburger */}
                 <button
                     onClick={() => setMobileOpen((v) => !v)}
-                    className={`flex md:hidden p-1.5 border rounded-lg transition-all cursor-pointer ${hamburgerColor}`}
+                    className={`flex lg:hidden p-1.5 border rounded-lg transition-all cursor-pointer ${hamburgerColor}`}
                     aria-label={mobileOpen ? "Close menu" : "Open menu"}
                     aria-expanded={mobileOpen}
                 >
@@ -165,7 +165,7 @@ const Navbar = () => {
             {mobileOpen && (
                 <nav
                     aria-label="Mobile navigation"
-                    className={`absolute top-full left-0 w-full backdrop-blur-xl border-b shadow-2xl flex flex-col p-4 gap-1 md:hidden transition-all duration-300 ${isDark ? "bg-[#041334]/95 border-white/10" : "bg-white/95 border-gray-200/40"
+                    className={`absolute top-full left-0 w-full backdrop-blur-xl border-b shadow-2xl flex flex-col p-4 gap-1 lg:hidden transition-all duration-300 ${isDark ? "bg-[#041334]/95 border-white/10" : "bg-white/95 border-gray-200/40"
                         }`}
                 >
                     {NAV_ITEMS.map(({ label, id }) => {
