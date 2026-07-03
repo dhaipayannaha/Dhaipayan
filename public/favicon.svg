@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Background -->
+  <rect width="48" height="48" rx="12" fill="#041334"/>
+  <!-- Accent border -->
+  <rect x="1.5" y="1.5" width="45" height="45" rx="11" fill="none" stroke="#8ea10f" stroke-width="1.5" opacity="0.6"/>
+  <!-- Letter D -->
+  <text
+    x="50%"
+    y="50%"
+    dominant-baseline="central"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="28"
+    font-weight="700"
+    fill="#8ea10f"
+    letter-spacing="-1"
+  >D</text>
+</svg>
